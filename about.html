@@ -18,8 +18,8 @@
       }
     </script>
   </head>
-  <body class="about-page">
-    <main class="about-shell">
+  <body class="article-page">
+    <main class="article about">
       <header class="top">
         <a href="./index.html">zoey-toolkit.com</a>
         <nav class="top-nav" aria-label="Site">
@@ -29,74 +29,37 @@
         </nav>
       </header>
 
-      <div class="about-blocks">
-        <article class="block block-name">
-          <p class="about-hi">Hi, I'm</p>
-          <h1>Zoey Fong</h1>
-          <p>I do frontend. With AI around, I touch a bit of everything too.</p>
-        </article>
+      <article>
+        <p class="about-hi">Hi, I'm</p>
+        <h1>Zoey Fong</h1>
+        <p class="article-dek">I do frontend. With AI around, I touch a bit of everything too.</p>
+        <p>I like automation, retro things, and sport, and I want to share my ideas.</p>
+        <p>These AI years are loud. I still want a few real feelings of my own, and a place to stand.</p>
+      </article>
 
-        <article class="block block-role">
-          <p class="block-label">Role</p>
-          <p class="block-value">Frontend engineer</p>
-        </article>
+      <section class="about-making" aria-labelledby="making-title">
+        <p class="article-kicker" id="making-title">Making</p>
 
-        <article class="block block-ai">
-          <p class="block-label">With AI</p>
-          <p class="block-value">I touch the whole stack</p>
-        </article>
+        <a class="about-letter" href="./folio.html">
+          <span class="about-letter-title">Folio</span>
+          <span class="about-letter-copy">Handwritten e-cards. Choose the paper, write the letter, seal it with wax, and wait for a reply.</span>
+          <span class="about-letter-foot">Read why I made Folio</span>
+        </a>
+        <p class="about-open"><a href="https://folio.zoey-toolkit.com/">folio.zoey-toolkit.com</a></p>
 
-        <article class="block block-likes">
-          <p class="block-label">Likes</p>
-          <p class="block-value">Automation, retro things, sport</p>
-        </article>
-
-        <article class="block block-writing">
-          <p class="block-label">Writing</p>
-          <p class="block-value">Ideas I want to share</p>
-        </article>
-
-        <article class="block block-folio">
-          <p class="block-label">Making</p>
-          <h2>Folio</h2>
-          <p>Handwritten e-cards. Choose the paper, write the letter, seal it with wax, and wait for a reply.</p>
-          <p class="block-links">
-            <a href="./folio.html">Read why I made Folio</a>
-            <a href="https://folio.zoey-toolkit.com/">Open Folio</a>
-          </p>
-        </article>
-
-        <article class="block block-preview block-acost" aria-label="aCost preview, locked">
-          <span class="preview-lock">Locked</span>
-          <p class="block-label">Preview</p>
-          <h2>aCost</h2>
-          <p>Categories and recognition. The demo includes a pet template.</p>
-          <span class="acost-list">
-            <span>Pets</span>
-            <span>Food</span>
-            <span>Coffee</span>
-            <span>Housing</span>
-          </span>
-        </article>
-
-        <article class="block block-preview block-dividends" aria-label="Dividends preview, locked">
-          <span class="preview-lock">Locked</span>
-          <p class="block-label">Preview</p>
-          <h2>Dividends</h2>
-          <p>High-dividend screens, Bollinger timing, and grid rules.</p>
-          <span class="div-metrics">
-            <span><em>Watchlist</em><b>—</b></span>
-            <span><em>Bollinger</em><b>—</b></span>
-            <span><em>Buy</em><b>—</b></span>
-            <span><em>Sell</em><b>—</b></span>
-          </span>
-        </article>
-
-        <aside class="block block-note">
-          <p class="block-label">A note</p>
-          <p>These AI years are loud. I still want a few real feelings of my own, and a place to stand.</p>
-        </aside>
-      </div>
+        <div class="about-locked">
+          <article class="about-seal" aria-label="aCost preview, locked">
+            <p class="about-seal-state">Locked</p>
+            <h2>aCost</h2>
+            <p>Categories and recognition.</p>
+          </article>
+          <article class="about-seal" aria-label="Dividends preview, locked">
+            <p class="about-seal-state">Locked</p>
+            <h2>Dividends</h2>
+            <p>High-dividend screens, Bollinger timing, and grid rules.</p>
+          </article>
+        </div>
+      </section>
     </main>
     <script src="./main.js"></script>
   </body>
