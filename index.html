@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zoey Fong</title>
+    <meta name="description" content="Zoey Fong, a frontend engineer. Writing, and Folio.">
+    <link rel="canonical" href="https://zoey-toolkit.com/">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Zoey",
+            "url": "https://zoey-toolkit.com/"
+          },
+          {
+            "@type": "Person",
+            "name": "Zoey Fong",
+            "url": "https://zoey-toolkit.com/about.html",
+            "jobTitle": "Frontend engineer",
+            "description": "Frontend engineer. I like automation, retro things, and sport. I want to share my ideas."
+          },
+          {
+            "@type": "Blog",
+            "name": "Zoey",
+            "url": "https://zoey-toolkit.com/"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="top">
+        <a href="./index.html">zoey-toolkit.com</a>
+        <nav class="top-nav" aria-label="Site">
+          <a href="./index.html" aria-current="page">Writing</a>
+          <a href="./about.html">About</a>
+          <a href="./folio.html">Folio</a>
+        </nav>
+      </header>
+
+      <section class="field" aria-label="Featured writing">
+        <h1 aria-label="Zoey Fong">
+          <span>Z</span><span>o</span><span>e</span><span>y</span>
+        </h1>
+
+        <a class="object is-active" data-plate="folio" href="./folio.html">
+          <span class="letter">
+            <span class="hand">Dear Leo,</span>
+            <span class="hand">Happy New Year!</span>
+            <span class="goldline"></span>
+            <span class="goldline short"></span>
+            <span class="letter-foot">
+              <span>December 29, 2026</span>
+              <span>Folio</span>
+            </span>
+          </span>
+          <span class="envelope"><span class="wax">F</span></span>
+        </a>
+
+        <div class="object locked-plate" data-plate="acost" hidden aria-label="aCost preview, locked">
+          <span class="preview preview-acost">
+            <span class="preview-lock">Locked</span>
+            <span class="acost-brand">aCost</span>
+            <span class="acost-title">Categories</span>
+            <span class="acost-banner">Demo mode. Changes are not saved.</span>
+            <span class="acost-list">
+              <span>Pets</span>
+              <span>Food</span>
+              <span>Coffee</span>
+              <span>Housing</span>
+            </span>
+          </span>
+        </div>
+
+        <div class="object locked-plate" data-plate="dividends" hidden aria-label="Dividends preview, locked">
+          <span class="preview preview-div">
+            <span class="preview-lock">Locked</span>
+            <span class="div-title">Dividends</span>
+            <span class="div-sub">High-dividend screens, Bollinger timing, grid rules</span>
+            <span class="div-metrics">
+              <span><em>Watchlist</em><b>—</b></span>
+              <span><em>Bollinger</em><b>—</b></span>
+              <span><em>Buy</em><b>—</b></span>
+              <span><em>Sell</em><b>—</b></span>
+            </span>
+          </span>
+        </div>
+      </section>
+
+      <section class="writing" aria-labelledby="writing-title">
+        <h2 id="writing-title">Writing</h2>
+        <a class="post-link" href="./folio.html">
+          <span class="post-title">Folio</span>
+          <span class="post-dek">Write to the people you want to keep close.</span>
+        </a>
+      </section>
+
+      <nav class="index" aria-label="Tools">
+        <button type="button" class="item is-on" data-tool="folio" aria-pressed="true">Folio</button>
+        <button type="button" class="item is-locked" data-tool="acost" aria-pressed="false">aCost <span>Locked</span></button>
+        <button type="button" class="item is-locked" data-tool="dividends" aria-pressed="false">Dividends <span>Locked</span></button>
+      </nav>
+
+      <p class="desc" id="desc">Handwritten e-cards. Choose the paper, write the letter, seal it with wax, and wait for a reply.</p>
+      <a class="open" id="open-tool" href="./folio.html">Read about Folio</a>
+    </main>
+    <script src="./main.js"></script>
+  </body>
+</html>
