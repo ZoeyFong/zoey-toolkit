@@ -625,6 +625,126 @@ body.is-ready .object.is-active .wax {
   to { opacity: 1; transform: translate3d(0, 0, 0); }
 }
 
+.about-age {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-top: 34px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  opacity: 0;
+}
+
+.about-age-label,
+.about-age-note {
+  font-family: Outfit, sans-serif;
+}
+
+.about-age-label {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.about-age-value {
+  font-family: Outfit, sans-serif;
+  font-size: clamp(28px, 4.4vw, 38px);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--wine);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.about-age-note {
+  flex-basis: 100%;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.about-record {
+  margin-top: 56px;
+}
+
+.about-record .article-kicker { margin-top: 0; }
+
+.about-group { margin-top: 26px; }
+
+.about-group-title {
+  margin: 0 0 4px;
+  font-family: Outfit, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  opacity: 0;
+}
+
+.about-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  opacity: 0;
+}
+
+.about-row:last-child { border-bottom: 1px solid var(--line); }
+
+.about-row-main { display: block; min-width: 0; }
+
+.about-row-title {
+  display: block;
+  font-size: 26px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.about-row-org,
+.about-row-when {
+  font-family: Outfit, sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.about-row-org {
+  display: block;
+  margin-top: 5px;
+  letter-spacing: 0.02em;
+}
+
+.about-row-when {
+  flex: none;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+body.is-ready .about-age,
+body.is-ready .about-record .article-kicker,
+body.is-ready .about-group-title,
+body.is-ready .about-row {
+  animation: fade-up 640ms var(--ease) forwards;
+}
+
+body.is-ready .about-age { animation-delay: 580ms; }
+body.is-ready .about-record .article-kicker { animation-delay: 660ms; }
+body.is-ready .about-group:nth-of-type(1) .about-group-title { animation-delay: 720ms; }
+body.is-ready .about-group:nth-of-type(1) .about-row:nth-child(1) { animation-delay: 780ms; }
+body.is-ready .about-group:nth-of-type(1) .about-row:nth-child(2) { animation-delay: 840ms; }
+body.is-ready .about-group:nth-of-type(2) .about-group-title { animation-delay: 900ms; }
+body.is-ready .about-group:nth-of-type(2) .about-row:nth-child(1) { animation-delay: 960ms; }
+body.is-ready .about-group:nth-of-type(2) .about-row:nth-child(2) { animation-delay: 1020ms; }
+
 .about-making {
   margin-top: 56px;
 }
@@ -732,11 +852,11 @@ body.is-ready .about-seal {
   animation: fade-up 640ms var(--ease) forwards;
 }
 
-body.is-ready .about-making .article-kicker { animation-delay: 980ms; }
-body.is-ready .about-letter { animation-delay: 1060ms; }
-body.is-ready .about-open { animation-delay: 1140ms; }
-body.is-ready .about-seal:nth-child(1) { animation-delay: 1220ms; }
-body.is-ready .about-seal:nth-child(2) { animation-delay: 1300ms; }
+body.is-ready .about-making .article-kicker { animation-delay: 1140ms; }
+body.is-ready .about-letter { animation-delay: 1220ms; }
+body.is-ready .about-open { animation-delay: 1300ms; }
+body.is-ready .about-seal:nth-child(1) { animation-delay: 1380ms; }
+body.is-ready .about-seal:nth-child(2) { animation-delay: 1460ms; }
 
 @media (max-width: 760px) {
   .page { padding: 20px 18px 22px; }
@@ -771,6 +891,18 @@ body.is-ready .about-seal:nth-child(2) { animation-delay: 1300ms; }
   .writing { margin-top: 18px; }
 
   .about-making { margin-top: 40px; }
+
+  .about-record { margin-top: 40px; }
+
+  .about-row {
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 0;
+  }
+
+  .about-row-title { font-size: 23px; }
+
+  .about-age { margin-top: 26px; }
 
   .about-letter { padding: 22px 18px 16px; }
 
@@ -813,6 +945,10 @@ body.is-ready .about-seal:nth-child(2) { animation-delay: 1300ms; }
   .article-dek,
   .article p,
   .about-hi,
+  .about-age,
+  .about-record .article-kicker,
+  .about-group-title,
+  .about-row,
   .about-making .article-kicker,
   .about-letter,
   .about-open,

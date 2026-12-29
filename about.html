@@ -13,8 +13,23 @@
         "@type": "Person",
         "name": "Zoey Fong",
         "url": "https://zoey-toolkit.com/about.html",
-        "jobTitle": "Frontend engineer",
-        "description": "Frontend engineer. I like automation, retro things, and sport. I want to share my ideas."
+        "jobTitle": "Frontend Engineer",
+        "description": "Frontend engineer. I like automation, retro things, and sport. I want to share my ideas.",
+        "birthDate": "1995-12-01",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "PayPal"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Melbourne"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Sun Yat-sen University"
+          }
+        ]
       }
     </script>
   </head>
@@ -35,7 +50,53 @@
         <p class="article-dek">I do frontend. With AI around, I touch a bit of everything too.</p>
         <p>I like automation, retro things, and sport, and I want to share my ideas.</p>
         <p>These AI years are loud. I still want a few real feelings of my own, and a place to stand.</p>
+
+        <div class="about-age">
+          <span class="about-age-label">Age</span>
+          <span class="about-age-value" id="age-value">—</span>
+          <span class="about-age-note">Borrowed time — spend it well.</span>
+        </div>
       </article>
+
+      <section class="about-record" aria-labelledby="record-title">
+        <p class="article-kicker" id="record-title">Record</p>
+
+        <div class="about-group">
+          <h2 class="about-group-title">Experience</h2>
+          <ol class="about-rows">
+            <li class="about-row">
+              <span class="about-row-main">
+                <span class="about-row-title">PayPal</span>
+              </span>
+              <span class="about-row-when">2025 — Present</span>
+            </li>
+            <li class="about-row">
+              <span class="about-row-main">
+                <span class="about-row-title">ByteDance</span>
+              </span>
+              <span class="about-row-when">2020 — 2025</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="about-group">
+          <h2 class="about-group-title">Education</h2>
+          <ol class="about-rows">
+            <li class="about-row">
+              <span class="about-row-main">
+                <span class="about-row-title">University of Melbourne</span>
+                <span class="about-row-org">M.Sc.</span>
+              </span>
+            </li>
+            <li class="about-row">
+              <span class="about-row-main">
+                <span class="about-row-title">Sun Yat-sen University</span>
+                <span class="about-row-org">B.Sc.</span>
+              </span>
+            </li>
+          </ol>
+        </div>
+      </section>
 
       <section class="about-making" aria-labelledby="making-title">
         <p class="article-kicker" id="making-title">Making</p>

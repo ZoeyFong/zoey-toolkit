@@ -3,6 +3,18 @@
     document.body.classList.add("is-ready");
   });
 
+  // 年龄按格里历平均年长换算，保留 8 位小数并持续刷新
+  var ageEl = document.getElementById("age-value");
+  if (ageEl) {
+    var born = Date.UTC(1995, 10, 30, 16, 0, 0); // 1995-12-01 00:00 UTC+8
+    var yearMs = 365.2425 * 24 * 60 * 60 * 1000;
+    var tick = function () {
+      ageEl.textContent = ((Date.now() - born) / yearMs).toFixed(8);
+    };
+    tick();
+    window.setInterval(tick, 100);
+  }
+
   var desc = document.getElementById("desc");
   var open = document.getElementById("open-tool");
   if (!desc || !open) return;
